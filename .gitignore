@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+app/build/
+*.iml
+local.properties
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Keystore
+*.jks
+*.keystore
+
+# Secrets
+*.properties
+!gradle.properties

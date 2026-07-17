@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules xmlns:tools="http://schemas.android.com/tools">
+    <cloud-backup>
+        <exclude domain="root" />
+        <exclude domain="database" path="classnotes_ai_db" />
+        <exclude domain="sharedpref" path="classnotes_ai_prefs.xml" />
+        <exclude domain="file" path="audio/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="root" />
+        <exclude domain="database" path="classnotes_ai_db" />
+        <exclude domain="sharedpref" path="classnotes_ai_prefs.xml" />
+        <exclude domain="file" path="audio/" />
+    </device-transfer>
+</data-extraction-rules>
